@@ -1,0 +1,1 @@
+Cada vez que te pida generar un ticket, crea un parlay con 3 partidos aleatorios de la LPF de Panamá, inventa cuotas realistas entre 1.50 y 2.50, y calcula la ganancia para una apuesta de $50. Después de generar los partidos, actualiza el archivo src/app/main-content.tsx con los nuevos datos para que se vean en la pantalla.
